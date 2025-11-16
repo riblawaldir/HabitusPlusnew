@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">HabitusPlus</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="create_account">Crear cuenta</string>
+    <string name="hint_full_name">Nombre completo</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_confirm_password">Confirmar contraseña</string>
+    <string name="btn_create_account">Crear cuenta</string>
+    <string name="text_go_to_login">¿Ya tienes una cuenta? Inicia sesión</string>
+    <string name="forgot_password_title">Recuperar contraseña</string>
+    <string name="forgot_password_subtitle">Ingresa tu correo y te enviaremos un código de verificación.</string>
+    <string name="btn_send_code">Enviar código</string>
+    <string name="back_to_login">¿Ya tienes una cuenta? Inicia sesión</string>
+
+</resources>
